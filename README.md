@@ -200,37 +200,37 @@ The final Power BI report integrates the analytical findings into six interactiv
 
 Provides a consolidated view of building coverage, emissions, energy performance, and investment prioritization.
 
-![Executive Overview](images/01_Executive_Overview)
+![Executive Overview](images/01_Executive_Overview.png)
 
 ### 2. Building Energy Performance
 
 Evaluates energy use intensity distributions, building age relationships, property family comparisons, and performance segmentation.
 
-![Building Energy Performance](images/02_Energy_Performance)
+![Building Energy Performance](images/02_Energy_Performance.png)
 
 ### 3. Building GHG Emissions Analysis
 
 Examines cumulative emissions concentration, emissions intensity across property families, and the highest-emitting buildings.
 
-![GHG Emissions Analysis](images/03_GHG_Emissions)
+![GHG Emissions Analysis](images/03_GHG_Emissions.png)
 
 ### 4. Building Natural Gas Dependence
 
 Evaluates natural gas consumption patterns, fuel dependence across building categories, and missing gas reporting information.
 
-![Natural Gas Dependence](images/04_Natural_Gas_Dependence)
+![Natural Gas Dependence](images/04_Natural_Gas_Dependence.png)
 
 ### 5. Building Reporting Coverage
 
 Examines analytical eligibility, benchmarking coverage, reporting gaps, and exclusion reasons.
 
-![Reporting Coverage](images/05_Reporting_Coverage)
+![Reporting Coverage](images/05_Reporting_Coverage.png)
 
 ### 6. Building Investment Prioritization
 
 Presents the weighted screening framework, priority building distribution, and comparisons between the screening population and the investment shortlist.
 
-![Investment Prioritization](images/06_Investment_Prioritization)
+![Investment Prioritization](images/06_Investment_Prioritization.png)
 
 ## Power BI Technical Implementation
 
